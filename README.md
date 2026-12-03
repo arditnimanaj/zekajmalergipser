@@ -21,6 +21,10 @@ Upload the **contents of `out/`** to the web host (LiteSpeed/Apache). The includ
 (`/uberuns`, `/Malerarbeiten`, …) to the new pages with a 301, and sets
 compression and caching.
 
+**Vercel:** `vercel.json` sets the build (Next.js preset, output `.next`), so it
+works even if the Vercel project still has the old Create React App settings
+(output `build`). It repeats the `.htaccess` redirects and caching for Vercel.
+
 ## Photos
 
 Original photos live in `assets/originals/Portfolio/<Gewerk>/`. After adding or

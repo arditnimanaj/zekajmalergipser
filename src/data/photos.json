@@ -1,0 +1,1941 @@
+{
+ "malerarbeiten": [
+  {
+   "src": "/img/malerarbeiten/001",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/002",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/003",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/004",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/005",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/006",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/007",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/008",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/009",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/010",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/011",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/012",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/013",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/014",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/015",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/016",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/017",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/018",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/019",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/020",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/021",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/022",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/malerarbeiten/023",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/malerarbeiten/024",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/025",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/026",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/027",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/028",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/029",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/030",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/031",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/032",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/033",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/034",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/035",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/malerarbeiten/036",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/037",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/038",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/039",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/040",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/041",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/042",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/043",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/044",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/045",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/046",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/047",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/malerarbeiten/048",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/049",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/malerarbeiten/050",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/051",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/052",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/053",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/054",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/055",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/malerarbeiten/056",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/malerarbeiten/057",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/058",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/malerarbeiten/059",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/060",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/malerarbeiten/061",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/malerarbeiten/062",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/malerarbeiten/063",
+   "width": 1288,
+   "height": 966
+  },
+  {
+   "src": "/img/malerarbeiten/064",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/malerarbeiten/065",
+   "width": 899,
+   "height": 1599
+  },
+  {
+   "src": "/img/malerarbeiten/066",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/malerarbeiten/067",
+   "width": 966,
+   "height": 1288
+  },
+  {
+   "src": "/img/malerarbeiten/068",
+   "width": 966,
+   "height": 1288
+  }
+ ],
+ "lackierarbeiten": [
+  {
+   "src": "/img/lackierarbeiten/001",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/002",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/003",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/004",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/005",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/006",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/007",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/008",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/009",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/lackierarbeiten/010",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/lackierarbeiten/011",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/lackierarbeiten/012",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/013",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/014",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/015",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/lackierarbeiten/016",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/017",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/018",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/lackierarbeiten/019",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/020",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/021",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/lackierarbeiten/022",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/023",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/lackierarbeiten/024",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/lackierarbeiten/025",
+   "width": 1080,
+   "height": 810
+  },
+  {
+   "src": "/img/lackierarbeiten/026",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/027",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/028",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/029",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/030",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/031",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/lackierarbeiten/032",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/lackierarbeiten/033",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/034",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/035",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/036",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/lackierarbeiten/037",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/038",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/039",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/lackierarbeiten/040",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/041",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/042",
+   "width": 1200,
+   "height": 1200
+  },
+  {
+   "src": "/img/lackierarbeiten/043",
+   "width": 1152,
+   "height": 2048
+  }
+ ],
+ "gipserarbeiten": [
+  {
+   "src": "/img/gipserarbeiten/001",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/002",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/003",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/gipserarbeiten/004",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/005",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/gipserarbeiten/006",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/007",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/008",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/009",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/010",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/gipserarbeiten/011",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/012",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/gipserarbeiten/013",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/014",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/gipserarbeiten/015",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/gipserarbeiten/016",
+   "width": 1200,
+   "height": 1600
+  }
+ ],
+ "fassadenarbeiten": [
+  {
+   "src": "/img/fassadenarbeiten/001",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/002",
+   "width": 2000,
+   "height": 1500
+  },
+  {
+   "src": "/img/fassadenarbeiten/003",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/fassadenarbeiten/004",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/005",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/006",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/007",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/008",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/009",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/010",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/011",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/012",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/013",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/014",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/015",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/016",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/017",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/018",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/019",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/020",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/021",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/022",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/023",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/024",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/025",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/026",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/027",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/028",
+   "width": 960,
+   "height": 960
+  },
+  {
+   "src": "/img/fassadenarbeiten/029",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/030",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/031",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/032",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/033",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/034",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/035",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/036",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/037",
+   "width": 900,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/038",
+   "width": 900,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/039",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/040",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/041",
+   "width": 1599,
+   "height": 899
+  },
+  {
+   "src": "/img/fassadenarbeiten/042",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/043",
+   "width": 960,
+   "height": 960
+  },
+  {
+   "src": "/img/fassadenarbeiten/044",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/045",
+   "width": 960,
+   "height": 960
+  },
+  {
+   "src": "/img/fassadenarbeiten/046",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/047",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/048",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/049",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/050",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/051",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/052",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/053",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/fassadenarbeiten/054",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/055",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/056",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/057",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/058",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/059",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/060",
+   "width": 899,
+   "height": 1599
+  },
+  {
+   "src": "/img/fassadenarbeiten/061",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/062",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/fassadenarbeiten/063",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/064",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/065",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/066",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/067",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/068",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/069",
+   "width": 960,
+   "height": 1280
+  },
+  {
+   "src": "/img/fassadenarbeiten/070",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/071",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/fassadenarbeiten/072",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/fassadenarbeiten/073",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/074",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/075",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/076",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/fassadenarbeiten/077",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/078",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/fassadenarbeiten/079",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/080",
+   "width": 1600,
+   "height": 900
+  },
+  {
+   "src": "/img/fassadenarbeiten/081",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/082",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/083",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/084",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/fassadenarbeiten/085",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/086",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/fassadenarbeiten/087",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/088",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/089",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/fassadenarbeiten/090",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/091",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/092",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/093",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/094",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/095",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/096",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/097",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/098",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/099",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/100",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/101",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/102",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/103",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/104",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/fassadenarbeiten/105",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/fassadenarbeiten/106",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/107",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/fassadenarbeiten/108",
+   "width": 1200,
+   "height": 1600
+  }
+ ],
+ "trockenbau": [
+  {
+   "src": "/img/trockenbau/001",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/trockenbau/002",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/trockenbau/003",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/trockenbau/004",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/trockenbau/005",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/trockenbau/006",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/trockenbau/007",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/trockenbau/008",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/009",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/010",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/011",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/012",
+   "width": 810,
+   "height": 1080
+  },
+  {
+   "src": "/img/trockenbau/013",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/014",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/015",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/016",
+   "width": 899,
+   "height": 1599
+  },
+  {
+   "src": "/img/trockenbau/017",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/trockenbau/018",
+   "width": 656,
+   "height": 1376
+  },
+  {
+   "src": "/img/trockenbau/019",
+   "width": 1152,
+   "height": 2048
+  }
+ ],
+ "bodenverlegung": [
+  {
+   "src": "/img/bodenverlegung/001",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/002",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/003",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/004",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/005",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/006",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/007",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/008",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/009",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/010",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/011",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/012",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/013",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/014",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/015",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/016",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/017",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/018",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/019",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/020",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/021",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/022",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/023",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/024",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/025",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/026",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/027",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/028",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/029",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/030",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/031",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/032",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/033",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/034",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/035",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/036",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/037",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/038",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/039",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/040",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/041",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/042",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/043",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/044",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/045",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/046",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/047",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/048",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/049",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/050",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/051",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/052",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/053",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/054",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/055",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/056",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/057",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/058",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/059",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/060",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/061",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/062",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/063",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/064",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/065",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/066",
+   "width": 2048,
+   "height": 1536
+  },
+  {
+   "src": "/img/bodenverlegung/067",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/068",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/069",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/070",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/071",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/072",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/073",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/074",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/075",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/076",
+   "width": 900,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/077",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/078",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/079",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/080",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/081",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/082",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/083",
+   "width": 900,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/084",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/085",
+   "width": 900,
+   "height": 900
+  },
+  {
+   "src": "/img/bodenverlegung/086",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/087",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/088",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/089",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/090",
+   "width": 900,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/091",
+   "width": 900,
+   "height": 900
+  },
+  {
+   "src": "/img/bodenverlegung/092",
+   "width": 1440,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/093",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/094",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/095",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/096",
+   "width": 1152,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/097",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/bodenverlegung/098",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/099",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/100",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/101",
+   "width": 900,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/102",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/103",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/bodenverlegung/104",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/105",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/bodenverlegung/106",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/107",
+   "width": 966,
+   "height": 1288
+  },
+  {
+   "src": "/img/bodenverlegung/108",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/109",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/110",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/111",
+   "width": 1536,
+   "height": 2048
+  },
+  {
+   "src": "/img/bodenverlegung/112",
+   "width": 1078,
+   "height": 1440
+  },
+  {
+   "src": "/img/bodenverlegung/113",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/114",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/115",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/116",
+   "width": 966,
+   "height": 1288
+  },
+  {
+   "src": "/img/bodenverlegung/117",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/118",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/119",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/120",
+   "width": 1600,
+   "height": 1200
+  },
+  {
+   "src": "/img/bodenverlegung/121",
+   "width": 1200,
+   "height": 1600
+  },
+  {
+   "src": "/img/bodenverlegung/122",
+   "width": 1440,
+   "height": 1078
+  },
+  {
+   "src": "/img/bodenverlegung/123",
+   "width": 1500,
+   "height": 2000
+  },
+  {
+   "src": "/img/bodenverlegung/124",
+   "width": 1500,
+   "height": 2000
+  }
+ ],
+ "covers": {
+  "malerarbeiten": {
+   "src": "/img/covers/malerarbeiten",
+   "width": 1080,
+   "height": 1080
+  },
+  "lackierarbeiten": {
+   "src": "/img/covers/lackierarbeiten",
+   "width": 1080,
+   "height": 1080
+  },
+  "gipserarbeiten": {
+   "src": "/img/covers/gipserarbeiten",
+   "width": 1200,
+   "height": 1157
+  },
+  "fassadenarbeiten": {
+   "src": "/img/covers/fassadenarbeiten",
+   "width": 1080,
+   "height": 1080
+  },
+  "trockenbau": {
+   "src": "/img/covers/trockenbau",
+   "width": 1080,
+   "height": 1080
+  },
+  "bodenverlegung": {
+   "src": "/img/covers/bodenverlegung",
+   "width": 1080,
+   "height": 1080
+  }
+ },
+ "hero": {
+  "src": "/img/hero",
+  "width": 1080,
+  "height": 1080
+ }
+}

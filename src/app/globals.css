@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Zekaj palette: limewash white, graphite, plaster grey, gentian blue. */
+:root {
+  --kalk: #f1f1ed;
+  --graphit: #1b1d1f;
+  --putz: #c8c6be;
+  --enzian: #1e4e8c;
+  --enzian-dark: #163b6b;
+  --stein: #5c5f61;
+
+  /* shadcn/ui theme tokens, mapped onto the palette above. */
+  --background: var(--kalk);
+  --foreground: var(--graphit);
+  --card: #f7f7f4;
+  --card-foreground: var(--graphit);
+  --popover: var(--kalk);
+  --popover-foreground: var(--graphit);
+  --primary: var(--enzian);
+  --primary-foreground: var(--kalk);
+  --secondary: #e4e3dd;
+  --secondary-foreground: var(--graphit);
+  --muted: #e4e3dd;
+  --muted-foreground: var(--stein);
+  --accent: #e4e3dd;
+  --accent-foreground: var(--graphit);
+  --destructive: #b42318;
+  --border: var(--putz);
+  --input: var(--putz);
+  --ring: var(--enzian);
+  /* Square corners throughout, like a paint chip. */
+  --radius: 0rem;
+}
+
+@theme inline {
+  --color-kalk: var(--kalk);
+  --color-graphit: var(--graphit);
+  --color-putz: var(--putz);
+  --color-enzian: var(--enzian);
+  --color-enzian-dark: var(--enzian-dark);
+  --color-stein: var(--stein);
+
+  /* Archivo is self-hosted and preloaded via next/font (see layout.tsx). */
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --radius-xl: var(--radius);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    font-variation-settings: "wdth" 100;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Condensed, heavy display type that echoes the ZEKAJ wordmark. */
+.display {
+  font-weight: 800;
+  font-stretch: 72%;
+  font-variation-settings: "wdth" 72;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  /* Long German compounds (Fassadensanierung) must never push past the edge. */
+  overflow-wrap: break-word;
+  hyphens: auto;
+  hyphenate-limit-chars: 12 5 5;
+}
+
+.measure {
+  max-width: 62ch;
+}
+
+/* Homepage hero entrance. CSS rather than JS so it runs from the first paint.
+   The photo is rolled on top to bottom like paint, with a blue roller edge. */
+@keyframes roll-on {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes roller {
+  0% {
+    top: 0;
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hero-photo {
+  animation: roll-on 1s cubic-bezier(0.65, 0, 0.35, 1) 0.05s both;
+}
+.hero-roller {
+  animation: roller 1.15s cubic-bezier(0.65, 0, 0.35, 1) 0.05s both;
+}
+.rise {
+  animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
+}
+
+:focus-visible {
+  outline: 3px solid var(--enzian);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

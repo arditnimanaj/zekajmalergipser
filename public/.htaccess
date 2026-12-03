@@ -1,5 +1,52 @@
+# Zekaj Maler & Gipser – static Next.js export (Apache / LiteSpeed).
+Options -MultiViews -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
-  RewriteEngine On RewriteBase / RewriteRule ^index\.html$ - [L] RewriteCond
-  %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteCond
-  %{REQUEST_FILENAME} !-l RewriteRule . /index.html [L]
+  RewriteEngine On
+  RewriteBase /
+
+  # One address for Google: https, without www.
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://zekajmalergipser.de%{REQUEST_URI} [R=301,L]
+
+  # Old URLs from the previous site -> new pages (301 keeps their Google ranking).
+  RewriteRule ^uberuns/?$ /ueber-uns/ [R=301,L,NC]
+  RewriteRule ^galerie$ /galerie/ [R=301,L,NC]
+  RewriteRule ^kontakt$ /kontakt/ [R=301,L,NC]
+  RewriteRule ^malerarbeiten/?$ /leistungen/malerarbeiten/ [R=301,L,NC]
+  RewriteRule ^lackierarbeiten/?$ /leistungen/lackierarbeiten/ [R=301,L,NC]
+  RewriteRule ^gipserarbeiten/?$ /leistungen/gipserarbeiten/ [R=301,L,NC]
+  RewriteRule ^fassadenarbeiten/?$ /leistungen/fassadenarbeiten/ [R=301,L,NC]
+  RewriteRule ^trockenbau/?$ /leistungen/trockenbau/ [R=301,L,NC]
+  RewriteRule ^bodenverlegung/?$ /leistungen/bodenverlegung/ [R=301,L,NC]
+</IfModule>
+
+# Compress text files.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml application/manifest+json image/svg+xml
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType application/manifest+json .webmanifest
+  AddType text/plain .txt
+</IfModule>
+
+# Caching: build files have hashed names (safe to keep a year); photos keep
+# their names when regenerated, so 30 days; HTML is always revalidated.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(webp|jpg|png|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|xml|txt|webmanifest)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>

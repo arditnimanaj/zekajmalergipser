@@ -1,70 +1,42 @@
-# Getting Started with Create React App
+# Zekaj Maler & Gipser – Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Next.js 16 (App Router) + Tailwind CSS 4 + shadcn/ui + framer-motion, exported as a
+static site (`output: "export"`), so it runs on any plain web host.
 
-## Available Scripts
+## Develop
 
-In the project directory, you can run:
+```bash
+npm install
+npm run dev -- -p 3100   # http://localhost:3100
+```
 
-### `npm start`
+## Build and deploy
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm run build            # writes the finished site to out/
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Upload the **contents of `out/`** to the web host (LiteSpeed/Apache). The included
+`.htaccess` forces `https://zekajmalergipser.de` (no www), sends the old URLs
+(`/uberuns`, `/Malerarbeiten`, …) to the new pages with a 301, and sets
+compression and caching.
 
-### `npm test`
+## Photos
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Original photos live in `assets/originals/Portfolio/<Gewerk>/`. After adding or
+removing photos run:
 
-### `npm run build`
+```bash
+npm run images   # WebP photos in public/img/**, src/data/photos.json, share images in public/og/
+npm run icons    # favicon and app icons (only if the logo changes)
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Where things are
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/data/contact.ts` – contact details and numbers (years, projects, team)
+- `src/data/site.ts` – service texts and photos
+- `src/app/**/page.tsx` – the pages (Home, Leistungen, Galerie, Über uns, Kontakt)
+- `src/components/ServiceFan.tsx` – the colour-fan service picker on the homepage
+- `src/components/Hero.tsx` – homepage hero with the paint-roller reveal
+- `src/components/ui/` – shadcn/ui components (Button, Sheet), themed in `src/app/globals.css`
+- `src/lib/seo.tsx` – page metadata and structured data (schema.org)
